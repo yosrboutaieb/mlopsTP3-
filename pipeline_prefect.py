@@ -45,7 +45,7 @@ def code_quality_task():
         check=False,
     )
     subprocess.run(
-        [sys.executable, "-m", "flake8", "--max-line-length=100", "."],
+        [sys.executable, "-m", "flake8", "--max-line-length=100", "--exclude=venv,__pycache__", "."],
         check=False,
     )
 
